@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Clientes Inteligente",
+  "description": "Um sistema moderno de cadastro de clientes (CRM) com integração de IA para gerar dados de exemplo e analisar perfis de clientes, com visualização de dados.",
+  "requestFramePermissions": []
+}
